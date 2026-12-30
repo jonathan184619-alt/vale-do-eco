@@ -1,23 +1,27 @@
-# Vale do Eco
+# Paintball
 
-RPG 3D de fronteira para duas pessoas, cada uma no seu celular, direto no navegador.
+Paintball 3D para duas pessoas, cada uma no seu aparelho: iPhone, Android ou PC, em qualquer combinação.
 
-## Jogar
+**Jogar:** https://jonathan184619-alt.github.io/vale-do-eco/
 
-Abra o jogo nos dois aparelhos (Safari no iPhone, Chrome no Android). Uma pessoa toca em **Criar partida** e a outra em **Entrar com código**.
+Para o link funcionar: Settings → Pages → *Deploy from a branch* → `main` → `/ (root)` → Save.
 
-## Desenvolver
+## Como jogar
 
-`index.html` é gerado. Edite os arquivos em `src/` e rode:
+1. Uma pessoa toca em **Criar partida** e envia o convite (ou dita o código de 4 números).
+2. A outra abre o link e toca em **Entrar**.
+3. Quem criou escolhe modo, campo e robôs e toca em **Começar**.
 
-```
-npm install
-npm run build
-```
+Modos: um contra o outro, juntos contra robôs, capturar a bandeira e treino. Campos: mata, arena inflável e neon à noite.
+
+**No PC:** WASD anda, mouse mira, botão esquerdo atira, direito aproxima, Shift corre, espaço pula, C ou Ctrl abaixa, G granada, R recarrega, Esc pausa.
+
+A internet serve para abrir a página e para um aparelho achar o outro (PeerJS); a partida vai direto entre os dois.
+
+## Código
+
+`src/` é o jogo; `npm install && npm run build` gera `index.html`, `game.js` e `assets/`. O RPG Vale do Eco está em [`rpg/`](rpg/).
 
 ## Créditos
 
-- [three.js](https://threejs.org) e modelos dos seus exemplos (personagens Mixamo e Ready Player Me, cavalo)
-- [EZ-Tree](https://github.com/dgreenheck/ez-tree), de Daniel Greenheck (MIT): árvores, grama, pedras, flores e som ambiente
-- Lobo adaptado do modelo [Fox](https://github.com/KhronosGroup/glTF-Sample-Assets/tree/main/Models/Fox): PixelMannen (CC0), animação de tomkranis (CC BY 4.0), conversão de @AsoboStudio e @scurest (CC BY 4.0)
-- [PeerJS](https://peerjs.com) para a conexão entre os celulares
+Personagens e animações: exemplos do three.js, Mixamo e Ready Player Me. Árvores: EZ-Tree (MIT). Rede: PeerJS (MIT). 3D: three.js (MIT).
