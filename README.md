@@ -1,6 +1,6 @@
 # Paintball
 
-Paintball 3D para duas pessoas, cada uma no seu aparelho: iPhone, Android ou PC, em qualquer combinação.
+Paintball tático 3D em primeira pessoa para duas pessoas, cada uma no seu aparelho: iPhone, Android ou PC, em qualquer combinação, com robôs completando os times.
 
 **Jogar:** https://jonathan184619-alt.github.io/vale-do-eco/
 
@@ -12,9 +12,11 @@ Para o link funcionar: Settings → Pages → *Deploy from a branch* → `main` 
 2. A outra abre o link e toca em **Entrar**.
 3. Quem criou escolhe modo, campo e robôs e toca em **Começar**.
 
-Modos: um contra o outro, juntos contra robôs, capturar a bandeira e treino. Campos: mata, arena inflável e neon à noite.
+**Modos:** bomba de tinta (rodadas, compra de equipamento, locais A e B), mata-mata, corrida de marcadores e capturar a bandeira. **Mapas:** cidade do deserto, armazém, mata, arena e noite.
 
-**No PC:** WASD anda, mouse mira, botão esquerdo atira, direito aproxima, Shift corre, espaço pula, C ou Ctrl abaixa, G granada, R recarrega, Esc pausa.
+**No PC:** WASD anda, mouse mira e atira, botão direito aproxima, Shift anda em silêncio, espaço pula, Ctrl ou C abaixa, R recarrega, 1 e 2 (ou roda) trocam o marcador, G granada de tinta, F fumaça, E planta e desarma, B compra, Tab placar, Esc pausa.
+
+**No celular:** só na horizontal (paisagem). Em Pausa → *Mover botões* dá para arrumar os botões do seu jeito; em *Ajustes* ficam tamanho, sensibilidade e tiro automático.
 
 A internet serve para abrir a página e para um aparelho achar o outro (PeerJS); a partida vai direto entre os dois.
 
@@ -24,4 +26,4 @@ A internet serve para abrir a página e para um aparelho achar o outro (PeerJS);
 
 ## Créditos
 
-Personagens e animações: exemplos do three.js, Mixamo e Ready Player Me. Árvores: EZ-Tree (MIT). Rede: PeerJS (MIT). 3D: three.js (MIT).
+Personagens e animações: exemplos do three.js, Mixamo e Ready Player Me. Árvores: EZ-Tree (MIT). Texturas de tijolo e madeira: exemplos do three.js. Terra, pedra e grama: Babylon.js Assets (CC BY 4.0, reduzidas). Iluminação: Poly Haven (CC0). Rede: PeerJS (MIT). 3D: three.js (MIT).
