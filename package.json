@@ -1,0 +1,7 @@
+{
+  "name": "vale-do-eco",
+  "private": true,
+  "type": "module",
+  "scripts": { "build": "node build/make.mjs" },
+  "devDependencies": { "esbuild": "0.28.2", "peerjs": "1.5.4", "three": "0.170.0" }
+}

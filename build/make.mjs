@@ -1,0 +1,3 @@
+import fs from'fs';import{build}from'esbuild';import{fileURLToPath}from'url';const r=fileURLToPath(new URL('../',import.meta.url));
+const o=await build({entryPoints:[r+'src/main.js'],bundle:true,minify:true,write:false,format:'iife',nodePaths:[r+'node_modules'],target:'es2020'});const pk={};for(const f of fs.readdirSync(r+'build/pack'))pk[f]=fs.readFileSync(r+'build/pack/'+f).toString('base64');
+const js=o.outputFiles[0].text.replace(/<\/script/g,'<\\/script');fs.writeFileSync(r+'index.html',fs.readFileSync(r+'src/index.html','utf8').replace('<!--CODE-->',()=>`<script>window.PACK=${JSON.stringify(pk)}</script>\n<script>${js}</script>`));console.log((fs.statSync(r+'index.html').size/1e6).toFixed(1)+' MB')
