@@ -1,8 +1,13 @@
 # Paintball
 
-Paintball tático 3D em primeira pessoa para duas pessoas, cada uma no seu aparelho: iPhone, Android ou PC, em qualquer combinação, com robôs completando os times.
+Paintball tático 3D em primeira pessoa para duas pessoas, cada uma no seu aparelho: Android ou PC, em qualquer combinação, com robôs completando os times.
 
-**Jogar:** https://jonathan184619-alt.github.io/vale-do-eco/
+**Jogar**
+
+- **Android:** baixe e instale o [paintball.apk](https://github.com/jonathan184619-alt/vale-do-eco/raw/main/baixar/paintball.apk).
+- **PC:** baixe o [paintball-pc.html](https://github.com/jonathan184619-alt/vale-do-eco/raw/main/baixar/paintball-pc.html) e abra no Chrome ou no Edge.
+
+Uma pessoa toca em *Criar partida* e passa o código de 4 números; a outra toca em *Entrar com código*.
 
 Para o link funcionar: Settings → Pages → *Deploy from a branch* → `main` → `/ (root)` → Save.
 
