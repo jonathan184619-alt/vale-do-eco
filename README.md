@@ -26,4 +26,4 @@ A internet serve para abrir a página e para um aparelho achar o outro (PeerJS);
 
 ## Créditos
 
-Personagens e animações: exemplos do three.js, Mixamo e Ready Player Me. Árvores: EZ-Tree (MIT). Texturas de tijolo e madeira: exemplos do three.js. Terra, pedra e grama: Babylon.js Assets (CC BY 4.0, reduzidas). Iluminação: Poly Haven (CC0). Rede: PeerJS (MIT). 3D: three.js (MIT).
+Personagens e animações: exemplos do three.js, Mixamo e Ready Player Me. Árvores: EZ-Tree (MIT). Texturas de tijolo e madeira: exemplos do three.js. Terra, pedra e grama: Babylon.js Assets (CC BY 4.0, reduzidas). Iluminação: Poly Haven (CC0). Mãos em primeira pessoa: WebXR Input Profiles (MIT). Rede: PeerJS (MIT). 3D: three.js (MIT).
